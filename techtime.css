@@ -1,0 +1,215 @@
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+body{
+  background-color: #004db3;
+  height: 200vh;
+}
+
+.nav-items{
+  float: left;
+  padding: 60px;
+  background-color: #004db3;
+  z-index: 1;
+}
+
+.logo{
+  position: fixed;
+  left: 8%;
+  font-family: "Rubik Distressed", system-ui;
+  color: white;
+  font-size: 47px;
+}
+.nav-item{
+  position: fixed;
+  top: 0%;
+  left: 38%;
+  padding: 70px;
+  color: #ccdbf0;
+  font-size: 16px;
+  word-spacing: 25px;
+}
+
+#nospacing{
+  word-spacing: normal;
+}
+
+.decor{
+  text-decoration: none;
+  color:  #ccdbf0;
+}
+
+
+.home{
+  color: white;
+}
+
+.click{
+  background-color: white;
+  color: #004db3;
+  border: 1px solid white;
+  border-radius: 5px;
+  padding: 18px;
+  width: 130px;
+}
+
+.text{
+  position: absolute;
+  top:45%;
+  width: 460px;
+  font-size: 58px;
+  left: 8%;
+  color: white;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.text1{
+  text-transform: capitalize;
+  position: absolute;
+  top:83%;
+  width: 520px;
+  font-size: 16px;
+  left: 8%;
+  color: white;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.click1{
+  color: white;
+  background-color: #004db3;
+  border: 1px solid white;
+  border-radius: 5px;
+  padding: 18px;
+  width: 220px;
+  position: absolute;
+  top: 95%;
+  left: 8%;
+}
+
+.click2{
+  background-color: white;
+  color: #004db3;
+  border: 1px solid white;
+  border-radius: 5px;
+  padding: 18px;
+  width: 130px;
+  position: absolute;
+  top: 95%;
+  left: 27%;
+}
+
+.images{
+  width: 70px;
+  height: 70px;
+}
+
+.img1{
+  position: absolute;
+  top: 110%;
+  left: 8%;
+}
+
+.img2{
+  position: absolute;
+  top: 110%;
+  left: 12%;
+}
+
+.img3{
+  position: absolute;
+  top: 110%;
+  left: 16%;
+}
+
+.img4{
+  position: absolute;
+  top: 110%;
+  left: 20%;
+}
+
+.img5{
+  position: absolute;
+  top: 110%;
+  left: 24%;
+}
+
+.previews{
+  position: absolute;
+  top: 112%;
+  left: 30%;
+  font-size: 20px;
+  color: white;
+}
+
+.hero{
+  width: 500px;
+  height: 600px;
+  position: absolute;
+  top: 30%;
+  right: 7%;
+}
+
+.img6{
+  position: absolute;
+  top: 80%;
+  left: 46%;
+}
+
+.img7{
+  position: absolute;
+  top: 69%;
+  right: 8%;
+}
+
+.img8{
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  top: 30%;
+  left: 17%;
+}
+
+.img9{
+  position: absolute;
+  top: 25%;
+  left: 48%;
+}
+
+.img10{
+  position: absolute;
+  top: 56%;
+  left: 58%;
+}
+
+.img11{
+  position: absolute;
+  top: 116%;
+  left: 54%;
+}
+
+.visual{
+  position: absolute;
+  top: 36%;
+  right: 6%;
+}
+
+.img13{
+   position: absolute;
+  top: 112%;
+  right: 4.5%;
+}
+
+.bulb{
+  position: absolute;
+  top: 18%;
+  left: 48%;
+}
+
+.img15{
+  position: absolute;
+  top: 81%;
+  left: 56%;
+}
